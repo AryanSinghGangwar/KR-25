@@ -43,7 +43,7 @@ function App() {
   };
 
   const isFormValid = () => {
-    const studentIdPattern = /^30\d{3}$/;
+    const studentIdPattern = /^\d{5}$/;
     const emailPattern = /^[^\s@]+@[^\s@]+\.[^\s@]+$/;
     return (
       studentIdPattern.test(formData.studentId) &&
